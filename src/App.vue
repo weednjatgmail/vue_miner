@@ -1,8 +1,10 @@
 //JS
 <script setup>
-import { computed, ref } from 'vue'
+import { computed } from 'vue'
 import { AppState } from './AppState.js'
 import { cheeseService } from './services/CheeseService.js'
+import Shop from './Shop.vue'
+
 
 
 
@@ -16,10 +18,13 @@ function mineCheese() {
 
 const cheese = computed(() => AppState.cheese)
 
+
+
+
+
 </script>
 
 
-//HTML
 
 
 <template>
@@ -32,11 +37,13 @@ const cheese = computed(() => AppState.cheese)
     alt="cheese">
 
 
+  <Shop />
+
 </template>
 
 
 
-//Styles
+
 
 <style lang="scss">
 @import "./assets/scss/main.scss";

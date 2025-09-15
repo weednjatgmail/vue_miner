@@ -3,6 +3,7 @@ import { AppState } from "@/AppState.js"
 
 
 
+
 class CheeseService {
 
     mineCheese() {
@@ -12,6 +13,10 @@ class CheeseService {
 
 
 
+
+    }
+
+    buyUpgrade() {
 
     }
 
